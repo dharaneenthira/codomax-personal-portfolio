@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Dharaneenthira R — B.E. Electronics and Communication Engineering student at VSB Engineering College, aspiring Software & Web Developer, and Codomax Digital Solutions Intern." />
+  <meta name="theme-color" content="#090d16" />
+  <title>Dharaneenthira R | Developer Portfolio</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Typography: Inter & JetBrains Mono with graceful system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <header class="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Dharaneenthira R Home">
+        <span class="brand-mark" aria-hidden="true">&lt;DR /&gt;</span>
+        <span class="brand-name">Dharaneenthira R</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#internship" class="nav-link">Internship</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== 1. HOME / HERO SECTION ==================== -->
+    <section id="home" class="hero-section">
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-glow hero-glow--cyan" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--indigo" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Codomax Digital Solutions Intern &bull; Week 1</span>
+          </div>
+
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">Dharaneenthira R</h1>
+
+          <p class="hero-role">
+            B.E. ECE Student &amp; Aspiring
+            <span class="typed-role" id="typed-role" aria-live="polite">Software Developer</span>
+          </p>
+
+          <p class="hero-summary">
+            3rd-year Electronics and Communication Engineering student at
+            <strong>VSB Engineering College</strong>, passionate about building
+            clean web applications, practical software systems, and embedded solutions.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <a href="https://github.com/dharaneenthira" target="_blank" rel="noopener noreferrer" class="btn btn-icon-ghost" aria-label="Visit GitHub profile">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+
+          <ul class="hero-metrics" aria-label="Quick Academic Summary">
+            <li class="metric-item">
+              <span class="metric-value">8.1</span>
+              <span class="metric-label">Current CGPA</span>
+            </li>
+            <li class="metric-item">
+              <span class="metric-value">3rd Year</span>
+              <span class="metric-label">B.E. ECE</span>
+            </li>
+            <li class="metric-item">
+              <span class="metric-value">4+</span>
+              <span class="metric-label">Featured Projects</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-visual" aria-label="Developer Profile Summary Card">
+          <div class="code-card">
+            <div class="code-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="code-filename">developer.profile.js</span>
+            </div>
+            <pre class="code-body"><code><span class="tok-kw">const</span> <span class="tok-var">developer</span> <span class="tok-op">=</span> {
+  <span class="tok-prop">name</span>: <span class="tok-str">"Dharaneenthira R"</span>,
+  <span class="tok-prop">degree</span>: <span class="tok-str">"B.E. ECE"</span>,
+  <span class="tok-prop">college</span>: <span class="tok-str">"VSB Engineering College"</span>,
+  <span class="tok-prop">year</span>: <span class="tok-str">"3rd Year"</span>,
+  <span class="tok-prop">cgpa</span>: <span class="tok-num">8.1</span>,
+  <span class="tok-prop">languages</span>: [<span class="tok-str">"Java"</span>, <span class="tok-str">"C"</span>, <span class="tok-str">"Python"</span>, <span class="tok-str">"JS"</span>],
+  <span class="tok-prop">interests</span>: [
+    <span class="tok-str">"Software Development"</span>,
+    <span class="tok-str">"Web Development"</span>,
+    <span class="tok-str">"Embedded Systems"</span>
+  ],
+  <span class="tok-prop">internship</span>: <span class="tok-str">"Codomax Digital Solutions"</span>
+};</code></pre>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT ME SECTION ==================== -->
+    <section id="about" class="section reveal">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">01 / Introduction</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">
+            Bridging hardware foundations with modern software and full-stack web engineering.
+          </p>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-narrative card">
+            <h3>Turning Curiosity Into Working Systems</h3>
+            <p>
+              I am <strong>Dharaneenthira R</strong>, a 3rd-year undergraduate pursuing
+              <strong>B.E. Electronics and Communication Engineering</strong> at
+              <strong>VSB Engineering College</strong> with a CGPA of <strong>8.1</strong>.
+            </p>
+            <p>
+              My engineering background gives me a structured approach to problem-solving
+              across both hardware and software layers. From writing foundational logic in
+              <strong>Java</strong> and <strong>C</strong> to building dynamic web applications
+              with <strong>HTML, CSS, JavaScript, Python, and Django</strong>, I enjoy crafting
+              solutions that address real-world needs.
+            </p>
+            <p>
+              Currently, I am strengthening my frontend engineering skills through the
+              <strong>Codomax Digital Solutions Internship</strong>, focusing on clean,
+              accessible, and responsive web interfaces.
+            </p>
+          </div>
+
+          <div class="focus-cards">
+            <article class="card focus-card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h4>Software Development</h4>
+                <p>Writing structured, maintainable code with strong fundamentals in Java, C, and Python.</p>
+              </div>
+            </article>
+
+            <article class="card focus-card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <div>
+                <h4>Web Development</h4>
+                <p>Designing responsive user interfaces and Django-powered web platforms.</p>
+              </div>
+            </article>
+
+            <article class="card focus-card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                  <line x1="20" y1="9" x2="23" y2="9"></line>
+                  <line x1="20" y1="14" x2="23" y2="14"></line>
+                  <line x1="1" y1="9" x2="4" y2="9"></line>
+                  <line x1="1" y1="14" x2="4" y2="14"></line>
+                </svg>
+              </div>
+              <div>
+                <h4>Embedded Systems</h4>
+                <p>Connecting sensors and microcontrollers such as Arduino for safety and automation.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. EDUCATION SECTION ==================== -->
+    <section id="education" class="section section-alt reveal">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">02 / Academics</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">
+            Academic foundation in Electronics and Communication Engineering.
+          </p>
+        </header>
+
+        <div class="education-timeline">
+          <article class="card education-card">
+            <div class="education-top">
+              <div>
+                <span class="edu-badge">Undergraduate Degree</span>
+                <h3>B.E. Electronics and Communication Engineering</h3>
+                <p class="edu-institution">VSB Engineering College</p>
+              </div>
+              <div class="edu-stats">
+                <div class="edu-stat-box">
+                  <span class="edu-stat-label">Year</span>
+                  <span class="edu-stat-value">3rd Year</span>
+                </div>
+                <div class="edu-stat-box edu-stat-box--highlight">
+                  <span class="edu-stat-label">CGPA</span>
+                  <span class="edu-stat-value">8.1</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="education-details">
+              <p>
+                Pursuing core coursework in electronics, digital systems, and embedded hardware
+                alongside active self-driven learning in software engineering, web technologies,
+                and full-stack Python/Django development.
+              </p>
+              <ul class="tag-list" aria-label="Areas of Interest">
+                <li class="tag">Software Development</li>
+                <li class="tag">Web Development</li>
+                <li class="tag">Embedded Systems</li>
+                <li class="tag">Java &amp; C Programming</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. TECHNICAL SKILLS SECTION ==================== -->
+    <section id="skills" class="section reveal">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">03 / Capabilities</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            Core languages, web technologies, and frameworks I work with.
+          </p>
+        </header>
+
+        <div class="filter-bar" role="group" aria-label="Filter Technical Skills">
+          <button type="button" class="filter-btn is-active" data-skill-filter="all" aria-pressed="true">All Skills</button>
+          <button type="button" class="filter-btn" data-skill-filter="language" aria-pressed="false">Languages</button>
+          <button type="button" class="filter-btn" data-skill-filter="frontend" aria-pressed="false">Frontend</button>
+          <button type="button" class="filter-btn" data-skill-filter="backend" aria-pressed="false">Backend</button>
+          <button type="button" class="filter-btn" data-skill-filter="embedded" aria-pressed="false">Embedded</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="card skill-card" data-skill-category="language">
+            <div class="skill-head">
+              <span class="skill-icon skill-icon--amber" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                  <line x1="6" y1="1" x2="6" y2="4"></line>
+                  <line x1="10" y1="1" x2="10" y2="4"></line>
+                  <line x1="14" y1="1" x2="14" y2="4"></line>
+                </svg>
+              </span>
+              <span class="skill-category-tag">Language</span>
+            </div>
+            <h3>Java</h3>
+            <p>Object-oriented programming, data structures, and structured application logic.</p>
+          </article>
+
+          <article class="card skill-card" data-skill-category="language embedded">
+            <div class="skill-head">
+              <span class="skill-icon skill-icon--cyan" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+              </span>
+              <span class="skill-category-tag">Language</span>
+            </div>
+            <h3>C</h3>
+            <p>Procedural programming, memory concepts, and low-level embedded logic.</p>
+          </article>
+
+          <article class="card skill-card" data-skill-category="frontend">
+            <div class="skill-head">
+              <span class="skill-icon skill-icon--orange" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <span class="skill-category-tag">Frontend</span>
+            </div>
+            <h3>HTML</h3>
+            <p>Semantic HTML5 markup, accessibility landmarks, and clean document structure.</p>
+          </article>
+
+          <article class="card skill-card" data-skill-category="frontend">
+            <div class="skill-head">
+              <span class="skill-icon skill-icon--indigo" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+              </span>
+              <span class="skill-category-tag">Frontend</span>
+            </div>
+            <h3>CSS</h3>
+            <p>Modern CSS3 layouts with Flexbox, Grid, custom properties, and responsive design.</p>
+          </article>
+
+          <article class="card skill-card" data-skill-category="frontend language">
+            <div class="skill-head">
+              <span class="skill-icon skill-icon--yellow" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </span>
+              <span class="skill-category-tag">Frontend / Language</span>
+            </div>
+            <h3>JavaScript</h3>
+            <p>DOM manipulation, interactive UI components, event handling, and client validation.</p>
+          </article>
+
+          <article class="card skill-card" data-skill-category="language backend">
+            <div class="skill-head">
+              <span class="skill-icon skill-icon--cyan" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+              </span>
+              <span class="skill-category-tag">Language / Backend</span>
+            </div>
+            <h3>Python</h3>
+            <p>Clean scripting, backend logic, and rapid prototyping for web applications.</p>
+          </article>
+
+          <article class="card skill-card" data-skill-category="backend">
+            <div class="skill-head">
+              <span class="skill-icon skill-icon--emerald" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </span>
+              <span class="skill-category-tag">Framework</span>
+            </div>
+            <h3>Django</h3>
+            <p>Full-stack MVC web architecture, routing, models, and server-rendered templates.</p>
+          </article>
+
+          <article class="card skill-card" data-skill-category="embedded">
+            <div class="skill-head">
+              <span class="skill-icon skill-icon--emerald" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                  <line x1="20" y1="9" x2="23" y2="9"></line>
+                  <line x1="20" y1="14" x2="23" y2="14"></line>
+                  <line x1="1" y1="9" x2="4" y2="9"></line>
+                  <line x1="1" y1="14" x2="4" y2="14"></line>
+                </svg>
+              </span>
+              <span class="skill-category-tag">Embedded</span>
+            </div>
+            <h3>Arduino &amp; Sensors</h3>
+            <p>Microcontroller prototyping and sensor integration such as the MQ-2 gas sensor.</p>
+          </article>
+        </div>
+
+        <!-- Graphical Engineering Pillars Visual -->
+        <div class="card pillars-visual" aria-label="Core Engineering Domains">
+          <div class="pillars-header">
+            <h3>Engineering Focus Pillars</h3>
+            <span class="pillars-badge">B.E. ECE &bull; Full-Stack &amp; Hardware</span>
+          </div>
+          <div class="pillars-grid">
+            <div class="pillar-item">
+              <div class="pillar-ring" style="--ring-color: #38bdf8;" aria-hidden="true">
+                <svg viewBox="0 0 80 80" width="72" height="72">
+                  <circle cx="40" cy="40" r="32" class="ring-track"></circle>
+                  <circle cx="40" cy="40" r="32" class="ring-fill ring-fill--1"></circle>
+                </svg>
+                <span class="ring-icon">DEV</span>
+              </div>
+              <div>
+                <h4>Software Core</h4>
+                <p>Java, C, Python</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-ring" style="--ring-color: #818cf8;" aria-hidden="true">
+                <svg viewBox="0 0 80 80" width="72" height="72">
+                  <circle cx="40" cy="40" r="32" class="ring-track"></circle>
+                  <circle cx="40" cy="40" r="32" class="ring-fill ring-fill--2"></circle>
+                </svg>
+                <span class="ring-icon">WEB</span>
+              </div>
+              <div>
+                <h4>Web Stack</h4>
+                <p>HTML, CSS, JS, Django</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-ring" style="--ring-color: #34d399;" aria-hidden="true">
+                <svg viewBox="0 0 80 80" width="72" height="72">
+                  <circle cx="40" cy="40" r="32" class="ring-track"></circle>
+                  <circle cx="40" cy="40" r="32" class="ring-fill ring-fill--3"></circle>
+                </svg>
+                <span class="ring-icon">IOT</span>
+              </div>
+              <div>
+                <h4>Embedded Systems</h4>
+                <p>Arduino, MQ-2 Sensor</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. PROJECTS SECTION ==================== -->
+    <section id="projects" class="section section-alt reveal">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">04 / Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Academic and personal builds across web platforms, embedded hardware, and AI tools.
+          </p>
+        </header>
+
+        <div class="filter-bar" role="group" aria-label="Filter Projects">
+          <button type="button" class="filter-btn is-active" data-project-filter="all" aria-pressed="true">All Projects</button>
+          <button type="button" class="filter-btn" data-project-filter="web" aria-pressed="false">Web &amp; Software</button>
+          <button type="button" class="filter-btn" data-project-filter="embedded" aria-pressed="false">Embedded</button>
+          <button type="button" class="filter-btn" data-project-filter="ai" aria-pressed="false">AI Platform</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card" data-project-category="web">
+            <div class="project-graphic" aria-hidden="true">
+              <svg viewBox="0 0 360 120" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="routeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#38bdf8" />
+                    <stop offset="100%" stop-color="#818cf8" />
+                  </linearGradient>
+                </defs>
+                <g stroke="rgba(148,163,184,0.14)" stroke-width="1">
+                  <line x1="0" y1="30" x2="360" y2="30" /><line x1="0" y1="60" x2="360" y2="60" /><line x1="0" y1="90" x2="360" y2="90" />
+                  <line x1="60" y1="0" x2="60" y2="120" /><line x1="140" y1="0" x2="140" y2="120" /><line x1="220" y1="0" x2="220" y2="120" /><line x1="300" y1="0" x2="300" y2="120" />
+                </g>
+                <path d="M 28 92 Q 95 92 125 56 T 235 46 T 330 28" fill="none" stroke="rgba(248,113,113,0.35)" stroke-width="3" stroke-dasharray="5 5" />
+                <path d="M 28 92 C 70 30, 140 88, 195 52 S 275 24, 330 28" fill="none" stroke="url(#routeGrad)" stroke-width="3.5" stroke-linecap="round" />
+                <circle cx="28" cy="92" r="6" fill="#38bdf8" />
+                <circle cx="195" cy="52" r="5" fill="#818cf8" />
+                <circle cx="330" cy="28" r="6" fill="#34d399" />
+                <circle cx="330" cy="28" r="12" fill="none" stroke="#34d399" stroke-opacity="0.4" stroke-width="1.5" />
+              </svg>
+              <span class="graphic-caption">Traffic-Aware Graph</span>
+            </div>
+            <div class="project-card-top">
+              <span class="project-type">Web &amp; Routing</span>
+              <span class="project-index">01</span>
+            </div>
+            <h3>Smart City Route – Traffic-Aware Route Planning</h3>
+            <p class="project-desc">
+              A web-based urban navigation solution that evaluates traffic-aware paths to assist
+              commuters with smarter route planning across city roads.
+            </p>
+            <ul class="tag-list project-tech">
+              <li class="tag">Python</li>
+              <li class="tag">Django</li>
+              <li class="tag">JavaScript</li>
+            </ul>
+            <div class="project-actions">
+              <button type="button" class="btn-link project-detail-btn" data-project-id="smart-city-route">
+                View Project Details
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card" data-project-category="embedded">
+            <div class="project-graphic" aria-hidden="true">
+              <svg viewBox="0 0 360 120" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#34d399" />
+                    <stop offset="65%" stop-color="#fbbf24" />
+                    <stop offset="100%" stop-color="#f87171" />
+                  </linearGradient>
+                </defs>
+                <rect x="26" y="34" width="52" height="52" rx="10" fill="rgba(52,211,153,0.12)" stroke="#34d399" stroke-width="1.5" />
+                <circle cx="52" cy="60" r="12" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="4 3" />
+                <text x="52" y="64" text-anchor="middle" fill="#a7f3d0" font-family="monospace" font-size="9" font-weight="700">MQ2</text>
+                <path d="M 96 68 L 130 68 L 146 54 L 164 78 L 184 44 L 204 74 L 224 26 L 246 84 L 266 56 L 332 56" fill="none" stroke="url(#waveGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                <line x1="96" y1="42" x2="332" y2="42" stroke="rgba(248,113,113,0.45)" stroke-width="1.2" stroke-dasharray="4 4" />
+                <circle cx="224" cy="26" r="5" fill="#f87171" />
+                <circle cx="224" cy="26" r="11" fill="none" stroke="#f87171" stroke-opacity="0.4" stroke-width="1.5" />
+              </svg>
+              <span class="graphic-caption">Sensor Telemetry &amp; Alert</span>
+            </div>
+            <div class="project-card-top">
+              <span class="project-type">Embedded / IoT</span>
+              <span class="project-index">02</span>
+            </div>
+            <h3>Smart LPG Gas Leakage Alert System</h3>
+            <p class="project-desc">
+              A hardware safety system built to monitor ambient LPG levels continuously and trigger
+              timely alerts when gas leakage crosses a safe threshold.
+            </p>
+            <ul class="tag-list project-tech">
+              <li class="tag">Arduino</li>
+              <li class="tag">MQ-2 Sensor</li>
+              <li class="tag">Embedded Systems</li>
+            </ul>
+            <div class="project-actions">
+              <button type="button" class="btn-link project-detail-btn" data-project-id="lpg-gas-alert">
+                View Project Details
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card" data-project-category="web">
+            <div class="project-graphic" aria-hidden="true">
+              <svg viewBox="0 0 360 120" preserveAspectRatio="xMidYMid slice">
+                <rect x="44" y="20" width="160" height="82" rx="10" fill="rgba(56,189,248,0.08)" stroke="rgba(56,189,248,0.35)" stroke-width="1.5" />
+                <circle cx="60" cy="34" r="3" fill="#ef4444" /><circle cx="70" cy="34" r="3" fill="#f59e0b" /><circle cx="80" cy="34" r="3" fill="#10b981" />
+                <rect x="58" y="48" width="60" height="8" rx="4" fill="#38bdf8" fill-opacity="0.6" />
+                <rect x="58" y="64" width="124" height="6" rx="3" fill="rgba(148,163,184,0.35)" />
+                <rect x="58" y="76" width="96" height="6" rx="3" fill="rgba(148,163,184,0.22)" />
+                <g transform="translate(268,62)" fill="rgba(129,140,248,0.25)" stroke="#818cf8" stroke-width="1.6">
+                  <ellipse cx="0" cy="6" rx="14" ry="11" />
+                  <circle cx="-14" cy="-9" r="5" />
+                  <circle cx="-5" cy="-15" r="5" />
+                  <circle cx="6" cy="-15" r="5" />
+                  <circle cx="15" cy="-9" r="5" />
+                </g>
+              </svg>
+              <span class="graphic-caption">Django Rescue Portal</span>
+            </div>
+            <div class="project-card-top">
+              <span class="project-type">Web Application</span>
+              <span class="project-index">03</span>
+            </div>
+            <h3>Pet Rescue Web Application</h3>
+            <p class="project-desc">
+              A centralized Django web platform designed to streamline reporting, listing, and
+              coordinating rescue and adoption efforts for stray and rescued pets.
+            </p>
+            <ul class="tag-list project-tech">
+              <li class="tag">Django</li>
+              <li class="tag">Python</li>
+              <li class="tag">Web Development</li>
+            </ul>
+            <div class="project-actions">
+              <button type="button" class="btn-link project-detail-btn" data-project-id="pet-rescue">
+                View Project Details
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="card project-card" data-project-category="ai web">
+            <div class="project-graphic" aria-hidden="true">
+              <svg viewBox="0 0 360 120" preserveAspectRatio="xMidYMid slice">
+                <g stroke="rgba(129,140,248,0.45)" stroke-width="1.5">
+                  <line x1="60" y1="34" x2="145" y2="60" /><line x1="60" y1="86" x2="145" y2="60" />
+                  <line x1="60" y1="34" x2="145" y2="28" /><line x1="60" y1="86" x2="145" y2="92" />
+                  <line x1="145" y1="28" x2="230" y2="60" /><line x1="145" y1="60" x2="230" y2="60" /><line x1="145" y1="92" x2="230" y2="60" />
+                </g>
+                <circle cx="60" cy="34" r="6" fill="#38bdf8" /><circle cx="60" cy="86" r="6" fill="#38bdf8" />
+                <circle cx="145" cy="28" r="6" fill="#818cf8" /><circle cx="145" cy="60" r="7" fill="#38bdf8" /><circle cx="145" cy="92" r="6" fill="#818cf8" />
+                <circle cx="230" cy="60" r="9" fill="#34d399" />
+                <rect x="262" y="72" width="12" height="24" rx="3" fill="#38bdf8" fill-opacity="0.7" />
+                <rect x="280" y="54" width="12" height="42" rx="3" fill="#818cf8" fill-opacity="0.8" />
+                <rect x="298" y="34" width="12" height="62" rx="3" fill="#34d399" fill-opacity="0.85" />
+              </svg>
+              <span class="graphic-caption">AI Readiness Engine</span>
+            </div>
+            <div class="project-card-top">
+              <span class="project-type">AI &amp; Career Tech</span>
+              <span class="project-index">04</span>
+            </div>
+            <h3>AI Placement Preparation Ecosystem</h3>
+            <p class="project-desc">
+              An integrated preparation platform concept focused on helping students practice
+              technical interviews, aptitude concepts, and placement readiness workflows.
+            </p>
+            <ul class="tag-list project-tech">
+              <li class="tag">AI Concepts</li>
+              <li class="tag">Software Development</li>
+              <li class="tag">Placement Readiness</li>
+            </ul>
+            <div class="project-actions">
+              <button type="button" class="btn-link project-detail-btn" data-project-id="ai-placement">
+                View Project Details
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. INTERNSHIP SECTION ==================== -->
+    <section id="internship" class="section reveal">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">05 / Experience</span>
+          <h2 class="section-title">Internship</h2>
+          <p class="section-subtitle">
+            Hands-on industry training in modern frontend web development.
+          </p>
+        </header>
+
+        <article class="card internship-card">
+          <div class="internship-header">
+            <div>
+              <span class="status-pill status-pill--inline">Active Internship &bull; Week 1</span>
+              <h3>Codomax Digital Solutions</h3>
+              <p class="internship-role">Web Development Intern</p>
+            </div>
+            <div class="internship-badge">
+              <span>Frontend Engineering</span>
+            </div>
+          </div>
+
+          <div class="internship-body">
+            <p>
+              Currently participating in the <strong>Codomax Digital Solutions Internship</strong>,
+              applying core web technologies to craft responsive, user-friendly interfaces with
+              clean code architecture and zero external framework dependencies.
+            </p>
+
+            <div class="milestone-box">
+              <h4>Week 1 Task Deliverable</h4>
+              <ul>
+                <li>Architected and built a responsive personal developer portfolio using semantic HTML5, modern CSS3, and vanilla JavaScript.</li>
+                <li>Implemented dark-theme design tokens, interactive project/skill filters, mobile drawer navigation, and accessible UI states.</li>
+                <li>Organized project assets and source files for maintainability and cross-device compatibility.</li>
+              </ul>
+            </div>
+
+            <ul class="tag-list" aria-label="Internship Technologies">
+              <li class="tag">HTML5</li>
+              <li class="tag">CSS3</li>
+              <li class="tag">Vanilla JavaScript</li>
+              <li class="tag">Responsive Design</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CONTACT SECTION ==================== -->
+    <section id="contact" class="section section-alt reveal">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">06 / Connect</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">
+            Open to software development opportunities, collaborations, and technical discussions.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="card contact-card">
+              <h3>Direct Links</h3>
+              <p class="contact-intro">
+                Reach out directly via email or connect through my profiles below.
+              </p>
+
+              <ul class="contact-links">
+                <li class="contact-link-item">
+                  <div class="contact-link-left">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                      </svg>
+                    </span>
+                    <div class="contact-link-meta">
+                      <span class="contact-label">Email</span>
+                      <a
+                        href="mailto:dharaneenthirar@gmail.com"
+                        class="contact-value"
+                      >
+                        dharaneenthirar@gmail.com
+                      </a>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    id="copy-email-btn"
+                    data-copy-value="dharaneenthirar@gmail.com"
+                    aria-label="Copy email address dharaneenthirar@gmail.com"
+                  >
+                    Copy
+                  </button>
+                </li>
+
+                <li class="contact-link-item">
+                  <div class="contact-link-left">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                      </svg>
+                    </span>
+                    <div class="contact-link-meta">
+                      <span class="contact-label">LinkedIn</span>
+                      <a
+                        href="https://github.com/dharaneenthira"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="contact-value"
+                      >
+                        github.com/dharaneenthira
+                      </a>
+                    </div>
+                  </div>
+                  <a
+                    href="https://github.com/dharaneenthira"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="visit-btn"
+                    aria-label="Open LinkedIn link"
+                  >
+                    Open &nearr;
+                  </a>
+                </li>
+
+                <li class="contact-link-item">
+                  <div class="contact-link-left">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                      </svg>
+                    </span>
+                    <div class="contact-link-meta">
+                      <span class="contact-label">GitHub</span>
+                      <a
+                        href="https://github.com/dharaneenthira"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="contact-value"
+                      >
+                        github.com/dharaneenthira
+                      </a>
+                    </div>
+                  </div>
+                  <a
+                    href="https://github.com/dharaneenthira"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="visit-btn"
+                    aria-label="Open GitHub profile"
+                  >
+                    Open &nearr;
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <form class="card contact-form" id="contact-form" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Enter your name" required />
+              <span class="field-error" id="error-name" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Your Email</label>
+              <input type="email" id="contact-email" name="email" placeholder="Enter your email address" required />
+              <span class="field-error" id="error-email" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+              <span class="field-error" id="error-message" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Dharaneenthira R. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+      <a href="#top" class="back-to-top-link">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button type="button" class="back-to-top-fab" id="back-to-top-fab" aria-label="Scroll back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- ==================== PROJECT DETAILS MODAL ==================== -->
+  <div class="modal-backdrop" id="project-modal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+        &times;
+      </button>
+      <span class="project-type" id="modal-category"></span>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-description" id="modal-description"></p>
+
+      <div class="modal-section">
+        <h4>Key Highlights</h4>
+        <ul id="modal-highlights" class="modal-highlights"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h4>Technologies</h4>
+        <ul id="modal-tags" class="tag-list"></ul>
+      </div>
+
+      <div class="modal-footer">
+        <a
+          href="https://github.com/dharaneenthira"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-secondary"
+        >
+          View Repositories on GitHub &nearr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
